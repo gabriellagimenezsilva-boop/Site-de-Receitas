@@ -3,26 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Almôndegas</title>
+  <title>Almôndegas ao Molho</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 15px; /* Espaço pequeno nas bordas esquerda e direita */
+    }
+
+    .voltar {
+      display: inline-block;
+      margin-bottom: 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    .imagem-prato {
+      width: 100%; /* Faz a imagem ir de uma ponta a outra dentro do espaço da página */
+      max-height: 450px;
+      object-fit: cover; /* Evita que a imagem fique esticada ou distorcida */
+      border-radius: 8px;
+      display: block;
+    }
+
+    .preparo {
+      margin-top: 20px;
+    }
+  </style>
 </head>
 <body>
 
-  <!-- Botão para voltar para a página inicial -->
-  <a href="index.html">← Voltar para o início</a>
+  <!-- Link para voltar ao cardápio -->
+  <a href="index.html" class="voltar">← Voltar</a>
 
-  <h1>Almôndegas</h1>
+  <!-- 1. Nome em cima -->
+  <h1>Almôndegas ao molho</h1>
 
-  <!-- Coloque o nome da sua imagem no lugar de almondegas.jpg -->
-  <img src="almondegas.jpg" alt="Prato de almôndegas" width="300">
+  <!-- 2. Imagem quase encostando nas bordas -->
+  <!-- Lembre-se de trocar o src pelo link da internet ou nome da sua foto -->
+  <img src="Almôndegas Ao Molho.webp" alt="Almôndegas ao molho" class="imagem-prato">
 
-  <h2>Descrição / Ingredientes</h2>
-  <p>Escreva aqui os detalhes, ingredientes ou o preço das almôndegas.</p>
-
-  <ul>
-    <li>Item 1</li>
-    <li>Item 2</li>
-    <li>Item 3</li>
-  </ul>
+  <!-- 3. Modo de preparo embaixo -->
+  <div class="preparo">
+    <h2>Modo de preparo</h2>
+    <p>Escreva aqui o passo a passo de como preparar as almôndegas...</p>
+  </div>
 
 </body>
 </html>
