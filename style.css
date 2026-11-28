@@ -72,19 +72,30 @@ body {
   color: #666666;
 }
 /* Cores do Título e Copinho Medidor */
+/* Cabeçalho centralizado e linha divisória antes das receitas */
+header {
+  text-align: center;
+  padding: 40px 20px 35px 20px;
+  border-bottom: 2px solid #E5D5C5; /* Divisão suave entre o cabeçalho e as receitas */
+  margin-bottom: 35px;
+}
+
+/* Título Medida Certa + Copinho centralizados */
 header h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
+  margin-top: 0;
+  margin-bottom: 22px;
 }
 
 .texto-marrom {
-  color: #5C3A21; /* Tom de marrom chocolate */
+  color: #5C3A21; /* Tom de marrom */
 }
 
 .texto-rosa {
-  color: #E06D8B; /* Tom de rosa suave */
+  color: #E06D8B; /* Tom de rosa */
 }
 
 .icone-copo {
@@ -93,9 +104,19 @@ header h1 {
   color: #E06D8B; /* Mesmo rosa do "Certa" */
 }
 
-/* Cores da Biografia */
+/* Quadrante branco com borda marrom e fonte Arial para a biografia */
 .bio-texto {
-  color: #1A1A1A; /* Preto */
+  background-color: #FFFFFF; /* Fundo branco */
+  border: 2px solid #5C3A21; /* Borda marrom */
+  border-radius: 12px; /* Cantos levemente arredondados */
+  padding: 20px 25px;
+  max-width: 680px; /* Largura elegante no centro da tela */
+  margin: 0 auto; /* Centraliza o quadrante na página */
+  font-family: Arial, Helvetica, sans-serif; /* Fonte Arial */
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1A1A1A; /* Texto em preto */
+  text-align: center;
 }
 
 .destaque-bio {
