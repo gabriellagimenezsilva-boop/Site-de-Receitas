@@ -71,8 +71,6 @@ body {
   font-size: 14px;
   color: #666666;
 }
-/* Cores do Título e Copinho Medidor */
-/* Cabeçalho centralizado e linha divisória antes das receitas */
 header {
   text-align: center;
   padding: 40px 20px 35px 20px;
@@ -85,9 +83,12 @@ header h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
   margin-top: 0;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
+  font-family: 'Pacifico', 'Baqueta Script', cursive; /* Estilo script */
+  font-size: 42px;
+  font-weight: normal; /* Fontes script ficam mais bonitas sem negrito forçado */
 }
 
 .texto-marrom {
@@ -99,21 +100,21 @@ header h1 {
 }
 
 .icone-copo {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   color: #E06D8B; /* Mesmo rosa do "Certa" */
 }
 
 /* Quadrante branco com borda marrom e fonte Arial para a biografia */
 .bio-texto {
   background-color: #FFFFFF; /* Fundo branco */
-  border: 2px solid #5C3A21; /* Borda marrom */
+  border: 3px solid #5C3A21; /* Borda marrom um pouquinho mais grossa (era 2px) */
   border-radius: 12px; /* Cantos levemente arredondados */
-  padding: 20px 25px;
-  max-width: 680px; /* Largura elegante no centro da tela */
+  padding: 24px 30px; /* Espaçamento interno um pouquinho maior */
+  max-width: 730px; /* Largura um pouquinho maior (era 680px) */
   margin: 0 auto; /* Centraliza o quadrante na página */
   font-family: Arial, Helvetica, sans-serif; /* Fonte Arial */
-  font-size: 16px;
+  font-size: 16.5px;
   line-height: 1.6;
   color: #1A1A1A; /* Texto em preto */
   text-align: center;
