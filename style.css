@@ -71,3 +71,34 @@ body {
   font-size: 14px;
   color: #666666;
 }
+/* Cores do Título e Copinho Medidor */
+header h1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.texto-marrom {
+  color: #5C3A21; /* Tom de marrom chocolate */
+}
+
+.texto-rosa {
+  color: #E06D8B; /* Tom de rosa suave */
+}
+
+.icone-copo {
+  width: 34px;
+  height: 34px;
+  color: #E06D8B; /* Mesmo rosa do "Certa" */
+}
+
+/* Cores da Biografia */
+.bio-texto {
+  color: #1A1A1A; /* Preto */
+}
+
+.destaque-bio {
+  color: #5C3A21; /* Marrom */
+  font-weight: 700; /* Negrito */
+}
