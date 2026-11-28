@@ -1,3 +1,6 @@
+*/* =========================================
+   1. CONFIGURAÇÕES GERAIS DA PÁGINA
+   ========================================= */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -11,44 +14,82 @@ body {
   padding: 20px;
 }
 
-/* Topo com Título e Biografia */
-.topo {
-  max-width: 800px;
-  margin: 0 auto 30px auto;
+/* =========================================
+   2. CABEÇALHO, TÍTULO E BIOGRAFIA
+   ========================================= */
+header {
   text-align: center;
-  background-color: #ffffff;
-  padding: 25px;
-  border-radius: 10px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  padding: 40px 20px 35px 20px;
+  border-bottom: 2px solid #E5D5C5; /* Divisão suave entre o cabeçalho e as receitas */
+  margin-bottom: 35px;
 }
 
-.topo h1 {
-  font-size: 28px;
-  margin-bottom: 10px;
-  color: #222222;
+/* Título Medida Certa + Copinho centralizados */
+header h1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-family: 'Pacifico', 'Baqueta Script', cursive;
+  font-size: 42px;
+  font-weight: normal;
 }
 
-.biografia {
-  font-size: 16px;
-  color: #666666;
-  line-height: 1.5;
+.texto-marrom {
+  color: #5C3A21; /* Tom de marrom */
 }
 
-/* Vitrine com 2 receitas por linha */
+.texto-rosa {
+  color: #E06D8B; /* Tom de rosa */
+}
+
+.icone-copo {
+  width: 36px;
+  height: 36px;
+  color: #E06D8B;
+}
+
+/* Quadrante branco com borda marrom para a biografia */
+.bio-texto {
+  background-color: #FFFFFF;
+  border: 3px solid #5C3A21;
+  border-radius: 12px;
+  padding: 24px 30px;
+  max-width: 730px;
+  margin: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: #1A1A1A;
+  text-align: center;
+}
+
+.destaque-bio {
+  color: #5C3A21;
+  font-weight: 700;
+}
+
+/* =========================================
+   3. VITRINE E CARDS DAS RECEITAS
+   ========================================= */
+/* Grade com 2 receitas por linha */
 .vitrine-receitas {
   max-width: 800px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  gap: 20px;
 }
 
-/* Card individual de cada receita */
+/* Moldura marrom única abraçando a foto e a descrição */
 .card-receita {
-  background-color: #ffffff;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  background-color: #FFFFFF;
+  border: 3px solid #5C3A21; /* Mesma moldura marrom da biografia */
+  border-radius: 12px;       /* Mesmos cantos arredondados da biografia */
+  overflow: hidden;          /* Faz a imagem respeitar os cantos arredondados */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
 }
 
 .card-receita img {
@@ -65,62 +106,11 @@ body {
 .info-receita h2 {
   font-size: 18px;
   margin-bottom: 6px;
+  color: #5C3A21; /* Deixa o título da receita combinando com a moldura */
 }
 
 .info-receita p {
   font-size: 14px;
   color: #666666;
-}
-header {
-  text-align: center;
-  padding: 40px 20px 35px 20px;
-  border-bottom: 2px solid #E5D5C5; /* Divisão suave entre o cabeçalho e as receitas */
-  margin-bottom: 35px;
-}
-
-/* Título Medida Certa + Copinho centralizados */
-header h1 {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 0;
-  margin-bottom: 24px;
-  font-family: 'Pacifico', 'Baqueta Script', cursive; /* Estilo script */
-  font-size: 42px;
-  font-weight: normal; /* Fontes script ficam mais bonitas sem negrito forçado */
-}
-
-.texto-marrom {
-  color: #5C3A21; /* Tom de marrom */
-}
-
-.texto-rosa {
-  color: #E06D8B; /* Tom de rosa */
-}
-
-.icone-copo {
-  width: 36px;
-  height: 36px;
-  color: #E06D8B; /* Mesmo rosa do "Certa" */
-}
-
-/* Quadrante branco com borda marrom e fonte Arial para a biografia */
-.bio-texto {
-  background-color: #FFFFFF; /* Fundo branco */
-  border: 3px solid #5C3A21; /* Borda marrom um pouquinho mais grossa (era 2px) */
-  border-radius: 12px; /* Cantos levemente arredondados */
-  padding: 24px 30px; /* Espaçamento interno um pouquinho maior */
-  max-width: 730px; /* Largura um pouquinho maior (era 680px) */
-  margin: 0 auto; /* Centraliza o quadrante na página */
-  font-family: Arial, Helvetica, sans-serif; /* Fonte Arial */
-  font-size: 16.5px;
-  line-height: 1.6;
-  color: #1A1A1A; /* Texto em preto */
-  text-align: center;
-}
-
-.destaque-bio {
-  color: #5C3A21; /* Marrom */
-  font-weight: 700; /* Negrito */
+  line-height: 1.4;
 }
