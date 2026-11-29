@@ -114,3 +114,109 @@ header h1 {
   color: #666666;
   line-height: 1.4;
 }
+/* =========================================
+4. PÁGINA INTERNA DA RECEITA
+   ========================================= */
+body.pagina-receita {
+  padding: 15px;
+}
+
+.voltar {
+  display: inline-block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: #5C3A21;
+  transition: transform 0.2s;
+}
+
+.voltar:hover {
+  transform: translateX(-3px);
+}
+
+.topo-receita {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.topo-receita h1 {
+  margin: 0;
+  color: #5C3A21;
+  font-size: 28px;
+}
+
+.barra-separadora {
+  width: 2px;
+  height: 32px;
+  background-color: #E5D5C5;
+}
+
+.logo-marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Pacifico', cursive;
+  font-size: 26px;
+}
+
+.logo-marca .icone-copo {
+  width: 26px;
+  height: 26px;
+}
+
+.imagem-prato {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.preparo {
+  margin-top: 20px;
+}
+
+.preparo h2 {
+  color: #5C3A21;
+  margin-bottom: 10px;
+}
+/* Barra fixa no topo quando rolar a página */
+.seletor-medidas {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #f5f5f5; /* Mesma cor do fundo para o texto não passar por trás transparente */
+  padding: 15px 0;
+  margin-top: 20px;
+  border-bottom: 2px solid #E5D5C5;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Conteúdo da receita alinhado à esquerda */
+.conteudo-receita {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.bloco-medida h2 {
+  color: #5C3A21;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.bloco-medida ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  color: #333333;
+}
+
+.bloco-medida p {
+  line-height: 1.6;
+  color: #333333;
+}
