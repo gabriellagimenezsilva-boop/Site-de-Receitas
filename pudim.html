@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pudim - Medida Certa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-receita">
+
+  <!-- Seta de voltar -->
+  <a href="index.html" class="voltar" aria-label="Voltar para o início">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+  </a>
+
+  <!-- Título centralizado + barra separadora + Logo Medida Certa -->
+  <div class="topo-receita">
+    <h1>Pudim</h1>
+    
+    <span class="barra-separadora"></span>
+    
+    <div class="logo-marca">
+      <span class="texto-marrom">Medida</span>
+      <span class="texto-rosa">Certa</span>
+      <svg class="icone-copo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 4h14l-1.5 15a2 2 0 0 1-2 1.8H8.5a2 2 0 0 1-2-1.8L5 4z"/>
+        <path d="M19 6h2a1 1 0 0 1 1 1v4a2 2 0 0 1-2 2h-1.5"/>
+        <line x1="9" y1="9" x2="13" y2="9"/>
+        <line x1="9" y1="13" x2="12" y2="13"/>
+        <line x1="9" y1="17" x2="13" y2="17"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Imagem do prato -->
+  <img src="Pudim.webp" alt="Pudim" class="imagem-prato">
+
+  <!-- 1. TÍTULO INGREDIENTES (Centralizado, marrom, negrito e maiúsculo) -->
+  <h2 class="titulo-secao">INGREDIENTES</h2>
+
+  <!-- 2. BARRA FIXA COM "MEDIR EM:" E OS BOTÕES UM POUCO MAIORES -->
+  <div class="seletor-medidas">
+    <span class="texto-medida">Medir em:</span>
+    <div class="botoes-medida">
+      <button type="button" class="btn-medida ativo" onclick="mostrarReceita('gramas', this)">Gramas</button>
+      <button type="button" class="btn-medida" onclick="mostrarReceita('xicaras', this)">Xícaras</button>
+      <button type="button" class="btn-medida" onclick="mostrarReceita('colheres', this)">Colheres</button>
+    </div>
+  </div>
+
+  <!-- 3. LISTA DE INGREDIENTES (Muda conforme o botão escolhido) -->
+  <div class="conteudo-receita">
+    
+    <!-- Versão em Gramas -->
+    <div id="receita-gramas" class="bloco-medida">
+      <ul>
+        <li>150g de ovos (3 unidades médias)</li>
+        <li>395g de leite condensado (1 lata ou caixinha)</li>
+        <li>300g de leite (300ml, a mesma medida da lata)</li>
+        <li>35g de açúcar (para a calda)</li>
+      </ul>
+    </div>
+
+    <!-- Versão em Xícaras -->
+    <div id="receita-xicaras" class="bloco-medida" style="display: none;">
+      <ul>
+        <li>3 ovos</li>
+        <li>1 e 1/4 de xícara (chá) de leite condensado (1 lata)</li>
+        <li>1 e 1/4 de xícara (chá) de leite (a mesma medida da lata)</li>
+        <li>3/16 de xícara (chá) de açúcar (equivalente a 3 colheres de sopa, para a calda)</li>
+      </ul>
+    </div>
+
+    <!-- Versão em Colheres -->
+    <div id="receita-colheres" class="bloco-medida" style="display: none;">
+      <ul>
+        <li>3 ovos</li>
+        <li>20 colheres (sopa) de leite condensado (1 lata)</li>
+        <li>20 colheres (sopa) de leite (a mesma medida da lata)</li>
+        <li>3 colheres (sopa) de açúcar (para a calda)</li>
+      </ul>
+    </div>
+
+    <!-- 4. MODO DE PREPARO EMBAIXO (Centralizado, marrom, negrito e maiúsculo) -->
+    <div class="preparo">
+      <h2 class="titulo-secao">MODO DE PREPARO</h2>
+      <p style="margin-bottom: 12px;"><strong>Tempo de preparo:</strong> 50 min (+ tempo de geladeira)</p>
+      <ol style="padding-left: 22px; line-height: 1.8; color: #333333;">
+        <li>Ligue o forno para preaquecer por 10 minutos em fogo baixo (180 °C).</li>
+        <li>Bata no liquidificador os ovos, o leite condensado e o leite por cerca de 3 minutos até ficar bem homogêneo.</li>
+        <li>Em uma panela (ou diretamente na forma), derreta o açúcar em fogo baixo até formar uma calda dourada e deixe esfriar um pouco.</li>
+        <li>Espalhe a calda no fundo e nas laterais de uma forma com furo no meio e despeje a mistura do pudim por cima.</li>
+        <li>Leve ao forno (não precisa ser em banho-maria) por aproximadamente 40 minutos, até dourar bem por cima e firmar.</li>
+        <li>Aguarde esfriar completamente e leve à geladeira antes de desenformar (de preferência de um dia para o outro).</li>
+      </ol>
+    </div>
+
+  </div>
+
+  <script>
+    function mostrarReceita(unidade, botaoClicado) {
+      // Esconde todas as listas de ingredientes
+      const blocos = document.querySelectorAll('.bloco-medida');
+      blocos.forEach(bloco => bloco.style.display = 'none');
+
+      // Mostra apenas a lista da unidade escolhida
+      document.getElementById('receita-' + unidade).style.display = 'block';
+
+      // Atualiza o destaque visual do botão ativo
+      const botoes = document.querySelectorAll('.btn-medida');
+      botoes.forEach(btn => btn.classList.remove('ativo'));
+      botaoClicado.classList.add('ativo');
+    }
+  </script>
+
+</body>
+</html>

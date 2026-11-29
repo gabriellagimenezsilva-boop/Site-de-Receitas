@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinnamom Rolls - Medida Certa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-receita">
+
+  <!-- Seta de voltar -->
+  <a href="index.html" class="voltar" aria-label="Voltar para o início">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+  </a>
+
+  <!-- Título centralizado + barra separadora + Logo Medida Certa -->
+  <div class="topo-receita">
+    <h1>Cinnamom Rolls</h1>
+    
+    <span class="barra-separadora"></span>
+    
+    <div class="logo-marca">
+      <span class="texto-marrom">Medida</span>
+      <span class="texto-rosa">Certa</span>
+      <svg class="icone-copo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 4h14l-1.5 15a2 2 0 0 1-2 1.8H8.5a2 2 0 0 1-2-1.8L5 4z"/>
+        <path d="M19 6h2a1 1 0 0 1 1 1v4a2 2 0 0 1-2 2h-1.5"/>
+        <line x1="9" y1="9" x2="13" y2="9"/>
+        <line x1="9" y1="13" x2="12" y2="13"/>
+        <line x1="9" y1="17" x2="13" y2="17"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Imagem do prato -->
+  <img src="Cinnamom Rolls.webp" alt="Cinnamom Rolls" class="imagem-prato">
+
+  <!-- 1. TÍTULO INGREDIENTES (Centralizado, marrom, negrito e maiúsculo) -->
+  <h2 class="titulo-secao">INGREDIENTES</h2>
+
+  <!-- 2. BARRA FIXA COM "MEDIR EM:" E OS BOTÕES UM POUCO MAIORES -->
+  <div class="seletor-medidas">
+    <span class="texto-medida">Medir em:</span>
+    <div class="botoes-medida">
+      <button type="button" class="btn-medida ativo" onclick="mostrarReceita('gramas', this)">Gramas</button>
+      <button type="button" class="btn-medida" onclick="mostrarReceita('xicaras', this)">Xícaras</button>
+      <button type="button" class="btn-medida" onclick="mostrarReceita('colheres', this)">Colheres</button>
+    </div>
+  </div>
+
+ <!-- 3. LISTA DE INGREDIENTES (Muda conforme o botão escolhido) -->
+  <div class="conteudo-receita">
+    
+    <!-- Versão em Gramas -->
+    <div id="receita-gramas" class="bloco-medida">
+      <p><strong>Massa:</strong></p>
+      <ul>
+        <li>10g de fermento biológico seco (1 envelope)</li>
+        <li>240g de leite morno (240ml)</li>
+        <li>75g de manteiga sem sal em temperatura ambiente</li>
+        <li>100g de açúcar</li>
+        <li>100g de ovos levemente batidos (2 unidades médias)</li>
+        <li>5g de sal</li>
+        <li>600g de farinha de trigo</li>
+      </ul>
+
+      <p style="margin-top: 16px;"><strong>Recheio:</strong></p>
+      <ul>
+        <li>75g de manteiga sem sal em temperatura ambiente</li>
+        <li>200g de açúcar mascavo</li>
+        <li>30g de canela em pó</li>
+      </ul>
+
+      <p style="margin-top: 16px;"><strong>Cobertura:</strong></p>
+      <ul>
+        <li>100g de manteiga sem sal em temperatura ambiente</li>
+        <li>180g de açúcar de confeiteiro</li>
+        <li>50g de cream cheese</li>
+        <li>Essência de baunilha a gosto</li>
+      </ul>
+    </div>
+
+    <!-- Versão em Xícaras -->
+    <div id="receita-xicaras" class="bloco-medida" style="display: none;">
+      <p><strong>Massa:</strong></p>
+      <ul>
+        <li>1 envelope de fermento biológico seco (cerca de 1/16 de xícara)</li>
+        <li>1 xícara (chá) de leite morno</li>
+        <li>1/3 de xícara (chá) de manteiga sem sal em temperatura ambiente</li>
+        <li>1/2 xícara (chá) de açúcar</li>
+        <li>2 ovos levemente batidos</li>
+        <li>1 colher (chá) de sal</li>
+        <li>4 xícaras (chá) de farinha de trigo</li>
+      </ul>
+
+      <p style="margin-top: 16px;"><strong>Recheio:</strong></p>
+      <ul>
+        <li>1/3 de xícara (chá) de manteiga sem sal em temperatura ambiente</li>
+        <li>1 e 1/4 de xícara (chá) de açúcar mascavo</li>
+        <li>1/4 de xícara (chá) rasa de canela em pó</li>
+      </ul>
+
+      <p style="margin-top: 16px;"><strong>Cobertura:</strong></p>
+      <ul>
+        <li>1/2 xícara (chá) de manteiga sem sal em temperatura ambiente</li>
+        <li>1 xícara (chá) cheia de açúcar de confeiteiro</li>
+        <li>1/4 de xícara (chá) de cream cheese</li>
+        <li>Essência de baunilha a gosto</li>
+      </ul>
+    </div>
+
+    <!-- Versão em Colheres -->
+    <div id="receita-colheres" class="bloco-medida" style="display: none;">
+      <p><strong>Massa:</strong></p>
+      <ul>
+        <li>1 colher (sopa) rasa de fermento biológico seco</li>
+        <li>16 colheres (sopa) de leite morno</li>
+        <li>6 colheres (sopa) de manteiga sem sal em temperatura ambiente</li>
+        <li>8 colheres (sopa) de açúcar</li>
+        <li>2 ovos levemente batidos</li>
+        <li>1 colher (chá) de sal</li>
+        <li>64 colheres (sopa) de farinha de trigo</li>
+      </ul>
+
+      <p style="margin-top: 16px;"><strong>Recheio:</strong></p>
+      <ul>
+        <li>6 colheres (sopa) de manteiga sem sal em temperatura ambiente</li>
+        <li>20 colheres (sopa) de açúcar mascavo</li>
+        <li>3 colheres (sopa) de canela em pó</li>
+      </ul>
+
+      <p style="margin-top: 16px;"><strong>Cobertura:</strong></p>
+      <ul>
+        <li>8 colheres (sopa) de manteiga sem sal em temperatura ambiente</li>
+        <li>18 colheres (sopa) de açúcar de confeiteiro</li>
+        <li>4 colheres (sopa) de cream cheese</li>
+        <li>Essência de baunilha a gosto</li>
+      </ul>
+    </div>
+
+    <!-- 4. MODO DE PREPARO EMBAIXO (Centralizado, marrom, negrito e maiúsculo) -->
+    <div class="preparo">
+      <h2 class="titulo-secao">MODO DE PREPARO</h2>
+      <p style="margin-bottom: 12px;"><strong>Tempo de preparo:</strong> 2h 30min</p>
+
+      <p><strong>Massa e recheio:</strong></p>
+      <ol style="padding-left: 22px; line-height: 1.8; color: #333333; margin-bottom: 16px;">
+        <li>Numa tigela, coloque o fermento biológico seco e o leite morno, misturando até dissolver.</li>
+        <li>Adicione a manteiga sem sal em temperatura ambiente, o açúcar, os ovos levemente batidos e o sal. Misture bem.</li>
+        <li>Acrescente a farinha de trigo aos poucos e sove bem a massa até ficar lisa e homogênea.</li>
+        <li>Deixe descansar por 1 hora numa tigela fechada com plástico filme (se estiver grudando nas mãos antes disso, adicione um pouco mais de farinha).</li>
+        <li>Retire a massa da tigela e, numa superfície enfarinhada, abra um retângulo de 55 cm x 40 cm.</li>
+        <li>Pincele a manteiga do recheio, polvilhe o açúcar mascavo já misturado com a canela em pó e enrole formando um rocambole.</li>
+        <li>Com a ajuda de uma linha, corte rodelas de 3 cm de largura e disponha numa forma de fundo falso untada (30 cm de diâmetro por 6,5 cm de altura).</li>
+        <li>Deixe descansar em local protegido do vento até dobrar de tamanho.</li>
+        <li>Leve ao forno preaquecido a 180 °C por cerca de 30 minutos.</li>
+      </ol>
+
+      <p><strong>Cobertura:</strong></p>
+      <ol style="padding-left: 22px; line-height: 1.8; color: #333333;">
+        <li>Na batedeira, coloque a manteiga sem sal em temperatura ambiente, o açúcar de confeiteiro, o cream cheese e a essência de baunilha.</li>
+        <li>Bata até obter um creme liso e fofo. Espalhe sobre os rolos de canela ainda quentes e sirva em seguida.</li>
+      </ol>
+    </div>
+
+  </div>
+
+  <script>
+    function mostrarReceita(unidade, botaoClicado) {
+      // Esconde todas as listas de ingredientes
+      const blocos = document.querySelectorAll('.bloco-medida');
+      blocos.forEach(bloco => bloco.style.display = 'none');
+
+      // Mostra apenas a lista da unidade escolhida
+      document.getElementById('receita-' + unidade).style.display = 'block';
+
+      // Atualiza o destaque visual do botão ativo
+      const botoes = document.querySelectorAll('.btn-medida');
+      botoes.forEach(btn => btn.classList.remove('ativo'));
+      botaoClicado.classList.add('ativo');
+    }
+  </script>
+
+</body>
+</html>

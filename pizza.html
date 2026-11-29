@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza - Medida Certa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-receita">
+
+  <!-- Seta de voltar -->
+  <a href="index.html" class="voltar" aria-label="Voltar para o início">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+  </a>
+
+  <!-- Título centralizado + barra separadora + Logo Medida Certa -->
+  <div class="topo-receita">
+    <h1>Pizza</h1>
+    
+    <span class="barra-separadora"></span>
+    
+    <div class="logo-marca">
+      <span class="texto-marrom">Medida</span>
+      <span class="texto-rosa">Certa</span>
+      <svg class="icone-copo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 4h14l-1.5 15a2 2 0 0 1-2 1.8H8.5a2 2 0 0 1-2-1.8L5 4z"/>
+        <path d="M19 6h2a1 1 0 0 1 1 1v4a2 2 0 0 1-2 2h-1.5"/>
+        <line x1="9" y1="9" x2="13" y2="9"/>
+        <line x1="9" y1="13" x2="12" y2="13"/>
+        <line x1="9" y1="17" x2="13" y2="17"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Imagem do prato -->
+  <img src="Pizza.webp" alt="Pizza" class="imagem-prato">
+
+  <!-- 1. TÍTULO INGREDIENTES (Centralizado, marrom, negrito e maiúsculo) -->
+  <h2 class="titulo-secao">INGREDIENTES</h2>
+
+  <!-- 2. BARRA FIXA COM "MEDIR EM:" E OS BOTÕES UM POUCO MAIORES -->
+  <div class="seletor-medidas">
+    <span class="texto-medida">Medir em:</span>
+    <div class="botoes-medida">
+      <button type="button" class="btn-medida ativo" onclick="mostrarReceita('gramas', this)">Gramas</button>
+      <button type="button" class="btn-medida" onclick="mostrarReceita('xicaras', this)">Xícaras</button>
+      <button type="button" class="btn-medida" onclick="mostrarReceita('colheres', this)">Colheres</button>
+    </div>
+  </div>
+
+  <!-- 3. LISTA DE INGREDIENTES (Muda conforme o botão escolhido) -->
+  <div class="conteudo-receita">
+    
+    <!-- Versão em Gramas -->
+    <div id="receita-gramas" class="bloco-medida">
+      <ul>
+        <li>1000g (1 kg) de farinha de trigo</li>
+        <li>30g de fermento biológico fresco (ou 10g do seco)</li>
+        <li>720g de água morna (720ml)</li>
+        <li>165g de óleo (cerca de 180ml)</li>
+        <li>5g de sal</li>
+        <li>5g de açúcar</li>
+        <li>15g de vinagre branco (15ml)</li>
+      </ul>
+    </div>
+
+    <!-- Versão em Xícaras -->
+    <div id="receita-xicaras" class="bloco-medida" style="display: none;">
+      <ul>
+        <li>8 e 1/3 de xícaras (chá) de farinha de trigo</li>
+        <li>1/8 de xícara (chá) de fermento biológico (cerca de 2 colheres de sopa)</li>
+        <li>3 xícaras (chá) de água morna</li>
+        <li>3/4 de xícara (chá) de óleo</li>
+        <li>1 colher (chá) de sal</li>
+        <li>1 colher (chá) de açúcar</li>
+        <li>1/16 de xícara (chá) de vinagre branco (equivalente a 1 colher de sopa)</li>
+      </ul>
+    </div>
+
+    <!-- Versão em Colheres -->
+    <div id="receita-colheres" class="bloco-medida" style="display: none;">
+      <ul>
+        <li>133 colheres (sopa) de farinha de trigo</li>
+        <li>2 colheres (sopa) de fermento biológico</li>
+        <li>48 colheres (sopa) de água morna</li>
+        <li>12 colheres (sopa) de óleo</li>
+        <li>1 colher (chá) de sal</li>
+        <li>1 colher (chá) de açúcar</li>
+        <li>1 colher (sopa) de vinagre branco</li>
+      </ul>
+    </div>
+
+    <!-- 4. MODO DE PREPARO EMBAIXO (Centralizado, marrom, negrito e maiúsculo) -->
+    <div class="preparo">
+      <h2 class="titulo-secao">MODO DE PREPARO</h2>
+      <p style="margin-bottom: 12px;"><strong>Tempo de preparo:</strong> 15 min (+ 30 min de descanso)</p>
+      <ol style="padding-left: 22px; line-height: 1.8; color: #333333;">
+        <li>Misture o fermento, o sal e o açúcar em um pouco de água morna, até que o fermento esteja completamente dissolvido.</li>
+        <li>Em seguida, adicione metade da medida de farinha de trigo e o óleo, mexendo até criar uma consistência pastosa.</li>
+        <li>Acrescente o restante da farinha de trigo, o vinagre branco e o restante da água morna, misturando bem.</li>
+        <li>Sove até a massa desgrudar das mãos e deixe crescer por 30 minutos.</li>
+        <li>Abra os discos de massa, fure o centro com um garfo e pincele o molho de tomate.</li>
+        <li>Leve ao forno médio preaquecido (180 °C) por cerca de 15 minutos antes de rechear a gosto e voltar ao forno para derreter o queijo.</li>
+      </ol>
+    </div>
+
+  </div>
+
+  <script>
+    function mostrarReceita(unidade, botaoClicado) {
+      // Esconde todas as listas de ingredientes
+      const blocos = document.querySelectorAll('.bloco-medida');
+      blocos.forEach(bloco => bloco.style.display = 'none');
+
+      // Mostra apenas a lista da unidade escolhida
+      document.getElementById('receita-' + unidade).style.display = 'block';
+
+      // Atualiza o destaque visual do botão ativo
+      const botoes = document.querySelectorAll('.btn-medida');
+      botoes.forEach(btn => btn.classList.remove('ativo'));
+      botaoClicado.classList.add('ativo');
+    }
+  </script>
+
+</body>
+</html>
