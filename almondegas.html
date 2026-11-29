@@ -146,4 +146,30 @@
         <li>Em uma panela, frite a cebola no azeite até dourar levemente.</li>
         <li>Adicione os tomates picados, o orégano e o molho inglês e deixe cozinhar em fogo médio.</li>
         <li>Acrescente o sal, o molho de pimenta e o extrato de tomate.</li>
-        <li>Coloque um pouco de água para
+        <li>Coloque um pouco de água para o molho render e deixe encorpar.</li>
+        <li>Quando o molho estiver encorpado, adicione as almôndegas cruas diretamente na panela e deixe cozinhar por cerca de 15 minutos em fogo médio.</li>
+        <li>Transfira as almôndegas para um refratário e cubra com o molho quente.</li>
+        <li>Finalize espalhando o molho cheddar por cima das almôndegas e sirva em seguida (acompanha muito bem batata palha ou fritas, arroz branco e salada verde).</li>
+      </ol>
+    </div>
+
+  </div>
+
+  <script>
+    function mostrarReceita(unidade, botaoClicado) {
+      // Esconde todas as listas de ingredientes
+      const blocos = document.querySelectorAll('.bloco-medida');
+      blocos.forEach(bloco => bloco.style.display = 'none');
+
+      // Mostra apenas a lista da unidade escolhida
+      document.getElementById('receita-' + unidade).style.display = 'block';
+
+      // Atualiza o destaque visual do botão ativo
+      const botoes = document.querySelectorAll('.btn-medida');
+      botoes.forEach(btn => btn.classList.remove('ativo'));
+      botaoClicado.classList.add('ativo');
+    }
+  </script>
+
+</body>
+</html>
