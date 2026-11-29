@@ -17,7 +17,32 @@
     </svg>
   </a>
 
-  <!-- Barra fixa de medidas (não some ao rolar a página) -->
+  <!-- Título centralizado + barra separadora + Logo Medida Certa -->
+  <div class="topo-receita">
+    <h1>Almôndegas ao molho</h1>
+    
+    <span class="barra-separadora"></span>
+    
+    <div class="logo-marca">
+      <span class="texto-marrom">Medida</span>
+      <span class="texto-rosa">Certa</span>
+      <svg class="icone-copo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 4h14l-1.5 15a2 2 0 0 1-2 1.8H8.5a2 2 0 0 1-2-1.8L5 4z"/>
+        <path d="M19 6h2a1 1 0 0 1 1 1v4a2 2 0 0 1-2 2h-1.5"/>
+        <line x1="9" y1="9" x2="13" y2="9"/>
+        <line x1="9" y1="13" x2="12" y2="13"/>
+        <line x1="9" y1="17" x2="13" y2="17"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Imagem do prato -->
+  <img src="Almôndegas Ao Molho.webp" alt="Almôndegas ao molho" class="imagem-prato">
+
+  <!-- 1. TÍTULO INGREDIENTES (Centralizado, marrom, negrito e maiúsculo) -->
+  <h2 class="titulo-secao">INGREDIENTES</h2>
+
+  <!-- 2. BARRA FIXA COM "MEDIR EM:" E OS BOTÕES UM POUCO MAIORES -->
   <div class="seletor-medidas">
     <span class="texto-medida">Medir em:</span>
     <div class="botoes-medida">
@@ -27,60 +52,54 @@
     </div>
   </div>
 
-  <!-- Área onde a receita aparece (alinhada à esquerda) -->
+  <!-- 3. LISTA DE INGREDIENTES (Muda conforme o botão escolhido) -->
   <div class="conteudo-receita">
     
-    <!-- 1. VERSÃO EM GRAMAS (começa visível) -->
+    <!-- Versão em Gramas -->
     <div id="receita-gramas" class="bloco-medida">
-      <h2>Ingredientes (em Gramas)</h2>
       <ul>
         <li>500g de carne moída</li>
         <li>60g de farinha de rosca</li>
         <li>300g de molho de tomate</li>
       </ul>
-
-      <h2>Modo de preparo</h2>
-      <p>Escreva aqui o passo a passo usando as medidas em gramas...</p>
     </div>
 
-    <!-- 2. VERSÃO EM XÍCARAS (começa escondida) -->
+    <!-- Versão em Xícaras -->
     <div id="receita-xicaras" class="bloco-medida" style="display: none;">
-      <h2>Ingredientes (em Xícaras)</h2>
       <ul>
         <li>2 e 1/2 xícaras de carne moída</li>
         <li>1/2 xícara de farinha de rosca</li>
         <li>1 e 1/4 xícara de molho de tomate</li>
       </ul>
-
-      <h2>Modo de preparo</h2>
-      <p>Escreva aqui o passo a passo usando as medidas em xícaras...</p>
     </div>
 
-    <!-- 3. VERSÃO EM COLHERES (começa escondida) -->
+    <!-- Versão em Colheres -->
     <div id="receita-colheres" class="bloco-medida" style="display: none;">
-      <h2>Ingredientes (em Colheres)</h2>
       <ul>
         <li>25 colheres de sopa de carne moída</li>
         <li>5 colheres de sopa de farinha de rosca</li>
         <li>15 colheres de sopa de molho de tomate</li>
       </ul>
+    </div>
 
-      <h2>Modo de preparo</h2>
-      <p>Escreva aqui o passo a passo usando as medidas em colheres...</p>
+    <!-- 4. MODO DE PREPARO EMBAIXO (Centralizado, marrom, negrito e maiúsculo) -->
+    <div class="preparo">
+      <h2 class="titulo-secao">MODO DE PREPARO</h2>
+      <p>Escreva aqui o passo a passo de como preparar as almôndegas...</p>
     </div>
 
   </div>
 
   <script>
     function mostrarReceita(unidade, botaoClicado) {
-      // 1. Esconde todas as três versões da receita
+      // Esconde todas as listas de ingredientes
       const blocos = document.querySelectorAll('.bloco-medida');
       blocos.forEach(bloco => bloco.style.display = 'none');
 
-      // 2. Mostra APENAS a versão que você clicou
+      // Mostra apenas a lista da unidade escolhida
       document.getElementById('receita-' + unidade).style.display = 'block';
 
-      // 3. Atualiza o destaque visual do botão marrom
+      // Atualiza o destaque visual do botão ativo
       const botoes = document.querySelectorAll('.btn-medida');
       botoes.forEach(btn => btn.classList.remove('ativo'));
       botaoClicado.classList.add('ativo');
@@ -89,4 +108,3 @@
 
 </body>
 </html>
-  
