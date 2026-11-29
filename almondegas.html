@@ -35,6 +35,47 @@
     .preparo {
       margin-top: 20px;
     }
+
+    /* Área da escolha de medidas */
+    .seletor-medidas {
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .texto-medida {
+      font-weight: bold;
+      color: #333;
+      margin-right: 4px;
+    }
+
+    .botoes-medida {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-medida {
+      background-color: #5C3A21; /* Troque pelo tom exato de marrom do Medida Certa */
+      color: #FFFFFF;
+      border: 2px solid transparent;
+      border-radius: 50px; /* Deixa o formato oval alongado */
+      padding: 8px 20px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+
+    .btn-medida:hover {
+      opacity: 0.9;
+    }
+
+    /* Destaque para o botão que estiver selecionado no momento */
+    .btn-medida.ativo {
+      box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4px #5C3A21;
+    }
   </style>
 </head>
 <body>
@@ -54,6 +95,27 @@
     <h2>Modo de preparo</h2>
     <p>Escreva aqui o passo a passo de como preparar as almôndegas...</p>
   </div>
+
+  <!-- 4. Opções de medidas embaixo do modo de preparo -->
+  <div class="seletor-medidas">
+    <span class="texto-medida">Medir em:</span>
+    <div class="botoes-medida">
+      <button type="button" class="btn-medida ativo" onclick="selecionarMedida(this)">Gramas</button>
+      <button type="button" class="btn-medida" onclick="selecionarMedida(this)">Xícaras</button>
+      <button type="button" class="btn-medida" onclick="selecionarMedida(this)">Colheres</button>
+    </div>
+  </div>
+
+  <script>
+    function selecionarMedida(botaoClicado) {
+      // Tira o destaque de todos os botões
+      const botoes = document.querySelectorAll('.btn-medida');
+      botoes.forEach(btn => btn.classList.remove('ativo'));
+      
+      // Coloca o destaque no botão clicado
+      botaoClicado.classList.add('ativo');
+    }
+  </script>
 
 </body>
 </html>
