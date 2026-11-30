@@ -52,7 +52,7 @@
     </div>
   </div>
 
-  <!-- 3. LISTA DE INGREDIENTES (Muda conforme o botão escolhido) -->
+ <!-- 3. LISTA DE INGREDIENTES (Muda conforme o botão escolhido) -->
   <div class="conteudo-receita">
     
     <!-- Versão em Gramas -->
@@ -151,4 +151,30 @@
       <p><strong>Massa e montagem:</strong></p>
       <ol style="padding-left: 22px; line-height: 1.8; color: #333333;">
         <li>Bata todos os ingredientes da massa no liquidificador até ficar homogêneo, adicionando o fermento por último (pulse apenas para misturar).</li>
-        <li>Unte uma forma retangular com margarina e
+        <li>Unte uma forma retangular com margarina e polvilhe com farinha de trigo.</li>
+        <li>Despeje a massa na forma e espalhe cuidadosamente o recheio por cima.</li>
+        <li>Se desejar, salpique um pouco mais de queijo ralado por cima para gratinar.</li>
+        <li>Leve ao forno preaquecido a 180 °C e asse por aproximadamente 40 minutos, até dourar bem.</li>
+      </ol>
+    </div>
+
+  </div>
+
+  <script>
+    function mostrarReceita(unidade, botaoClicado) {
+      // Esconde todas as listas de ingredientes
+      const blocos = document.querySelectorAll('.bloco-medida');
+      blocos.forEach(bloco => bloco.style.display = 'none');
+
+      // Mostra apenas a lista da unidade escolhida
+      document.getElementById('receita-' + unidade).style.display = 'block';
+
+      // Atualiza o destaque visual do botão ativo
+      const botoes = document.querySelectorAll('.btn-medida');
+      botoes.forEach(btn => btn.classList.remove('ativo'));
+      botaoClicado.classList.add('ativo');
+    }
+  </script>
+
+</body>
+</html>
